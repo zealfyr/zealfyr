@@ -5,17 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy - ZealFyr</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1a1a1a; background: #fff; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1a1a1a; background: #fff; }
   h1 { font-size: 26px; margin-bottom: 4px; }
-  h2 { font-size: 18px; margin-top: 28px; margin-bottom: 8px; }
+  h2 { font-size: 20px; margin-top: 32px; margin-bottom: 8px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+  h3 { font-size: 16px; margin-top: 20px; margin-bottom: 6px; color: #222; }
   p, li { font-size: 14px; color: #444; }
-  ul { padding-left: 20px; }
+  ul, ol { padding-left: 20px; }
   li { margin-bottom: 6px; }
   .updated { color: #888; font-size: 13px; margin-top: 0; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 12px 0; }
   th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
   th { background: #f5f5f5; font-weight: 600; }
   strong { color: #1a1a1a; }
+  hr { border: none; border-top: 1px solid #eee; margin: 16px 0; }
 </style>
 </head>
 <body>
@@ -24,55 +26,112 @@
 <p class="updated">Last updated: June 12, 2026</p>
 
 <h2>1. Introduction</h2>
-<p>ZealFyr ("we," "our," "us") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard your information when you use our app. By using ZealFyr, you agree to the practices described here.</p>
+<p>ZealFyr ("we," "our," "us") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard your information when you use our mobile app. By using ZealFyr, you agree to the practices described here.</p>
 
 <h2>2. Information We Collect</h2>
 
-<p><strong>You provide:</strong> Google account info (name, email, profile photo), focus objectives, session notes, and task lists.</p>
-
-<p><strong>Collected automatically:</strong> Session duration, start/end times, escape attempts, XP, rank tier, streaks, and daily quest progress. Device model, OS version, and app version for analytics.</p>
-
-<p><strong>From permissions you grant:</strong></p>
-
-<h3>Accessibility Service</h3>
-<p>Used <strong>only</strong> during active focus sessions to detect when you navigate to non-whitelisted apps. We track the foreground app package name — <strong>nothing else</strong>. No screen content, no keystrokes, no passwords, no communications. All data stays on your device and is never stored or transmitted. Revocable anytime in Settings.</p>
-
-<h3>Notification Listener</h3>
-<p>Temporarily suppresses non-essential notifications during sessions. All notifications are restored when the session ends. No notification content is stored or transmitted.</p>
-
-<h3>Overlay (SYSTEM_ALERT_WINDOW)</h3>
-<p>Shows your session timer over other apps during focus sessions.</p>
-
-<h3>Other Permissions</h3>
-<table>
-  <tr><th>Permission</th><th>Purpose</th></tr>
-  <tr><td>INTERNET</td><td>Cloud sync, AI reports, authentication</td></tr>
-  <tr><td>POST_NOTIFICATIONS</td><td>Session reminders and timer alerts</td></tr>
-  <tr><td>RECEIVE_BOOT_COMPLETED</td><td>Restore scheduled sessions after reboot</td></tr>
-  <tr><td>FOREGROUND_SERVICE</td><td>Keep timer running in background</td></tr>
-  <tr><td>SCHEDULE_EXACT_ALARM</td><td>Precise session scheduling</td></tr>
-  <tr><td>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</td><td>Prevent OS from killing the session</td></tr>
-  <tr><td>WAKE_LOCK</td><td>Keep screen on during sessions</td></tr>
-  <tr><td>VIBRATE</td><td>Timer completion alerts</td></tr>
-  <tr><td>USE_FULL_SCREEN_INTENT</td><td>Session start notifications</td></tr>
-</table>
-
-<h2>3. How We Use Your Data</h2>
+<h3>2.1 Information You Provide</h3>
 <ul>
-  <li>Run the session timer and focus tracking features</li>
-  <li>Calculate XP, ranks, streaks, and daily quests</li>
+  <li><strong>Account Information:</strong> When you sign in with Google, we collect your name, email address, and profile picture.</li>
+  <li><strong>Session Data:</strong> Focus objectives, session names, notes, and task lists you create within the App.</li>
+  <li><strong>Feedback:</strong> Any communications you send to us.</li>
+</ul>
+
+<h3>2.2 Information Collected Automatically</h3>
+<ul>
+  <li><strong>App Usage Data:</strong> Session duration, start/end times, escape attempts, and completion status.</li>
+  <li><strong>Rank &amp; Progress:</strong> XP, rank tier, streak count, weekly abandon count, and daily quest progress.</li>
+  <li><strong>Device Information:</strong> Android device model, OS version, and app version for analytics and crash reporting.</li>
+</ul>
+
+<h3>2.3 Information from Permissions</h3>
+<p>With your explicit consent, the App uses the following permissions. Each permission is requested only when needed, and you can revoke any permission at any time through your device Settings.</p>
+
+<h4>Accessibility Service (BIND_ACCESSIBILITY_SERVICE)</h4>
+<p><strong>When it's active:</strong> Only during an active focus session. The service is idle when you're not in a session.</p>
+<p><strong>What it accesses:</strong></p>
+<ul>
+  <li>The package name of the app currently in the foreground (e.g., <code>com.instagram.android</code>)</li>
+  <li>System window change events (when you switch apps or open the notification drawer)</li>
+</ul>
+<p><strong>What it does NOT access:</strong></p>
+<ul>
+  <li>Screen content, text, images, or forms you interact with</li>
+  <li>Keystrokes, passwords, credit card numbers, or any text input</li>
+  <li>Personal communications (messages, emails, calls)</li>
+  <li>File names, URLs, or browsing history</li>
+  <li>Any data from apps you whitelist (allowed apps are never monitored)</li>
+</ul>
+<p><strong>How the data is used:</strong> To record a distraction event when you navigate to a non-whitelisted app during a session. To optionally return you to the focus session when lock mode is enabled.</p>
+<p><strong>Data retention:</strong> The foreground app package name is stored locally on your device as part of your session timeline. It is never sent to our servers or any third party.</p>
+<p><strong>User control:</strong> Settings &rarr; Accessibility &rarr; ZealFyr. Disabling it prevents distraction tracking and lock mode.</p>
+
+<h4>Notification Listener Service</h4>
+<p><strong>When it's active:</strong> Only during an active focus session. Idle when no session is running.</p>
+<p><strong>What it accesses:</strong></p>
+<ul>
+  <li>Notification metadata (app package name, title, text content) as they arrive</li>
+  <li>Notification categories and priority levels</li>
+</ul>
+<p><strong>What it does NOT access:</strong></p>
+<ul>
+  <li>Notification content is never stored, logged, or transmitted</li>
+  <li>Historical notifications already in the drawer are not read</li>
+</ul>
+<p><strong>How the data is used:</strong> To suppress non-essential notifications during sessions. All suppressed notifications are restored when the session ends.</p>
+<p><strong>User control:</strong> Settings &rarr; Apps &rarr; ZealFyr &rarr; Notifications &rarr; Notification Listener Access. Disabling means notifications won't be suppressed.</p>
+
+<h4>Overlay Permission (SYSTEM_ALERT_WINDOW)</h4>
+<p><strong>When it's active:</strong> Only during an active focus session.</p>
+<p><strong>What it accesses:</strong> Permission to draw over other apps to display the session timer overlay.</p>
+<p><strong>What it does NOT access:</strong> The overlay does not read content from apps beneath it, capture screenshots, or intercept touch events.</p>
+<p><strong>User control:</strong> Settings &rarr; Apps &rarr; ZealFyr &rarr; Display over other apps. Without it, the timer overlay won't appear.</p>
+
+<h4>Internet (INTERNET)</h4>
+<p><strong>When it's active:</strong> On demand for Google sign-in, cloud sync, AI report generation, and app updates.</p>
+<p><strong>Data handling:</strong> Encrypted via TLS. No network logs are retained. You can use the app offline with limited functionality.</p>
+
+<h4>Notifications (POST_NOTIFICATIONS)</h4>
+<p><strong>When it's active:</strong> For session reminders, active session timer in notification tray, and session completion/escape summaries.</p>
+<p><strong>User control:</strong> Per-channel control in Settings &rarr; Apps &rarr; ZealFyr &rarr; Notifications.</p>
+
+<h4>Boot Completed (RECEIVE_BOOT_COMPLETED)</h4>
+<p><strong>Purpose:</strong> To reschedule pending focus sessions after a device restart. Without this, scheduled sessions would be lost after reboot.</p>
+
+<h4>Foreground Service</h4>
+<p><strong>Purpose:</strong> Keeps the session timer running reliably in the background so your session isn't killed when you switch apps.</p>
+
+<h4>Exact Alarm (SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM)</h4>
+<p><strong>Purpose:</strong> Fires scheduled sessions at the precise time you set. Without this, start times could be delayed by the system.</p>
+
+<h4>Battery Optimization Ignore (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)</h4>
+<p><strong>Purpose:</strong> Prevents the system from killing the session service during deep sleep. Revocable in Settings &rarr; Apps &rarr; ZealFyr &rarr; Battery.</p>
+
+<h4>Wake Lock (WAKE_LOCK)</h4>
+<p><strong>Purpose:</strong> Prevents screen from turning off during sessions. Optional and user-configurable within session settings.</p>
+
+<h4>Vibrate (VIBRATE)</h4>
+<p><strong>Purpose:</strong> Haptic feedback for timer completion and escape attempt alerts.</p>
+
+<h4>Full Screen Intent (USE_FULL_SCREEN_INTENT)</h4>
+<p><strong>Purpose:</strong> Displays a full-screen notification when a scheduled session begins, even if the device is locked.</p>
+
+<h2>3. How We Use Your Information</h2>
+<ul>
+  <li>Operate and maintain the App's core functionality (session timer, focus tracking)</li>
+  <li>Calculate gamification metrics (XP, ranks, streaks, daily quests)</li>
   <li>Generate AI-powered session reports (via Groq API)</li>
-  <li>Sync progress across devices via cloud backup</li>
-  <li>Send scheduled session reminders</li>
-  <li>Improve the app through anonymous analytics</li>
+  <li>Sync your progress across devices via cloud backup</li>
+  <li>Improve the App through anonymous analytics</li>
+  <li>Send session reminders and schedule notifications</li>
+  <li>Respond to your inquiries and support requests</li>
 </ul>
 
 <h2>4. Data Storage &amp; Processing</h2>
-<p><strong>Local:</strong> Most data (sessions, tasks, notes, rank) stays on your device in Room Database.</p>
+<p><strong>Local:</strong> Most data (sessions, tasks, notes, rank) stays on your device in Room Database (SQLite).</p>
 <p><strong>Cloud:</strong> If signed in with Google, session history, rank, and backlog tasks sync to Firebase for cross-device access.</p>
-<p><strong>AI Reports:</strong> Anonymized session data (duration, task status, notes) is sent to Groq Inc. for report generation. No PII beyond what you voluntarily enter in notes.</p>
+<p><strong>AI Reports:</strong> Anonymized session data is sent to Groq Inc. for report generation. No PII beyond what you voluntarily enter in session notes.</p>
 
-<h2>5. Third-Party Services</h2>
 <table>
   <tr><th>Service</th><th>Purpose</th><th>Data Shared</th></tr>
   <tr><td>Google Firebase</td><td>Auth, cloud sync, analytics</td><td>Email, name, session metadata</td></tr>
@@ -80,10 +139,10 @@
   <tr><td>Google Play Services</td><td>Distribution, crash reporting</td><td>Device info, crash logs</td></tr>
 </table>
 
-<h2>6. Data Retention &amp; Security</h2>
-<p>We keep your data while your account is active. Encrypted in transit (TLS). Local data is isolated per user. Request deletion anytime at zealfyr@gmail.com — we'll delete cloud data within 30 days.</p>
+<h2>5. Data Retention &amp; Security</h2>
+<p>We keep your data while your account is active. Encrypted in transit (TLS). Local data is isolated per user. Request deletion anytime at <strong>zealfyr@gmail.com</strong> — we'll delete cloud data within 30 days.</p>
 
-<h2>7. Your Rights</h2>
+<h2>6. Your Rights</h2>
 <ul>
   <li>Revoke any permission anytime in device Settings</li>
   <li>Request account deletion via email</li>
@@ -91,17 +150,15 @@
   <li>Opt out of analytics in App Settings</li>
 </ul>
 
-<h2>8. Accessibility Service Disclosure (Play Store Required)</h2>
+<h2>7. Accessibility Service Disclosure (Play Store Required)</h2>
 <p>ZealFyr uses Accessibility Service <strong>only</strong> to detect foreground app changes during active focus sessions and optionally return you to the session in lock mode. We <strong>do not</strong> collect personal data, read screen content, intercept keystrokes, or transmit accessibility data off-device. Active only during sessions. Revocable anytime.</p>
 
-<h2>9. Children's Privacy</h2>
-<p>Not intended for users under 13. We don't knowingly collect data from children. If we discover such data, we delete it immediately.</p>
+<h2>8. Children's Privacy</h2>
+<p>Not intended for users under 13. We don't knowingly collect data from children. If discovered, we delete it immediately.</p>
 
-<h2>10. Changes &amp; Contact</h2>
-<p>We may update this policy. Material changes notified via the app. For questions or deletion requests:</p>
+<h2>9. Changes &amp; Contact</h2>
+<p>We may update this policy. Material changes notified via the app.</p>
 <p><strong>Email:</strong> zealfyr@gmail.com</p>
-
-
 
 </body>
 </html>
